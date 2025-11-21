@@ -1,15 +1,15 @@
-# Ignore datasets
+# Ignore Python env
+venv/
+.venv/
+
+# Ignore large datasets
 dataset/
 data/
 *.csv
 
-# Ignore macOS junk files
+# Ignore macOS junk
 .DS_Store
 */.DS_Store
-
-# Ignore Python venv
-venv/
-.venv/
 
 # Ignore Jupyter checkpoints
 .ipynb_checkpoints/
